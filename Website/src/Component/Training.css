@@ -1,0 +1,83 @@
+.training-container {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  position: relative;
+  background: #2f97dc; 
+  padding: 50px;
+   margin-right:20px;
+  height:100%;
+  color: white;
+  overflow: hidden;
+}
+.step-title {
+  color: rgb(237, 241, 8);
+  align-items: center;
+  text-align: center;
+  font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  font-size: 28px;
+  font-weight: bold;
+  margin-top: -20px;
+}
+.steps-section {
+  position: relative;
+  height: 400px;         
+  padding: 60px;
+  background: blue; 
+   margin-right:12px;  
+}
+
+.step-box {
+  position: absolute;
+  background: #ffb800;
+  color: black;
+  font-weight: bold;
+  margin:12px;
+  border-radius: 25px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  width: 180px;
+  text-align: center;
+  z-index: 1;
+}
+
+.flag-img {
+  width: 90px;
+  position: absolute;
+  margin-top:-115px;
+  margin-left:50px;
+  transform: translateX(-50%);
+}
+
+.man-behind {
+  position: absolute;
+  bottom: 50px;
+  left: 0;                
+  width: 400px;
+  height: 350px;
+  z-index: 0;
+  pointer-events: none;
+}
+
+
+@media screen and (max-width: 1200px) {
+  .steps-section {
+    height: 350px;
+  }
+  .man-behind {
+    width: 120px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .steps-section {
+    height: 300px;
+    padding: 30px;
+  }
+  .man-behind {
+    width: 100px;
+  }
+  .step-box {
+    width: 140px;
+    padding: 10px 15px;
+  }
+}
